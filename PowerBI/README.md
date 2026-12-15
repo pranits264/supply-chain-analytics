@@ -17,3 +17,7 @@ Tools Used
 - DAX
 - Power Query
 
+Dashboard File
+
+The Power BI dashboard file will be provided through Google Drive.
+link : https://drive.google.com/file/d/1ofQ1VsPw02-4InLWq58ZFLcVI3ticv2t/view?usp=sharing
