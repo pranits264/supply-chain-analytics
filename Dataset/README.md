@@ -12,6 +12,9 @@ Dataset Information
 
 Dataset Source
 The dataset is available through its original public source.
+### Dataset Source
+
+[DataCo SMART SUPPLY CHAIN – Mendeley Data](https://data.mendeley.com/datasets/8gx2fvg2k6/5)
 
 The original dataset is not included in this repository due to its file size.
 
