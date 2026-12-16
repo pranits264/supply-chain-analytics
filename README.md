@@ -71,25 +71,16 @@ Project Highlights
 
 
 Project Outcomes
-
-- Analyzed 180,519 supply chain records to understand overall business and operational performance.
-- Evaluated sales, profitability, product categories, and customer segments.
-- Identified that approximately 54.83% of recorded orders were classified as late deliveries.
-- Compared shipping modes and identified differences in average shipping delays.
-- Identified Second Class shipping as having the highest average delay of approximately 1.99 days.
-- Analyzed regional and monthly business trends to understand supply chain performance.
-- Developed interactive Power BI dashboards to support business performance monitoring.
-
-
+- Analyzed 180,519 supply chain records (66K orders, 384K units, and $36.78M in sales) using Python, MySQL, and a 5-page Power BI dashboard to evaluate profitability and fulfillment SLAs.
+- Identified a logistics bottleneck where 54.68% of shipments were late (3.50 actual days vs. 2.93 scheduled days).
+- Found that First Class and Second Class shipping modes show the highest SLA misses in Europe and LATAM.
+- Determined that Europe (29.6%) and LATAM (27.9%) drive 57.5% of total revenue.
+- Found that Fishing ($6.9M sales, $0.76M profit; 10.78% overall margin) leads category profitability.g.
 
 Business Recommendations
 
-- Improve Delivery Performance: Investigate the major reasons behind late deliveries and improve coordination between shipping operations and order fulfillment teams.
-- Review Second Class Shipping: Investigate the operational factors contributing to the higher average delay of approximately 1.99 days and identify opportunities to improve delivery efficiency.
-- Optimize Shipping Schedules: Review scheduled shipping timelines and align delivery commitments with actual operational performance.
-- Monitor Regional Performance: Regularly monitor regional sales, profitability, and delivery performance to identify areas requiring operational improvements.
-- Improve Product Performance Monitoring: Track product and category-level sales and profitability to support better inventory and business planning decisions.
-- Strengthen Performance Monitoring: Use Power BI dashboards to regularly monitor sales, profitability, shipping performance, and delivery status.
+- Recalibrate delivery SLAs for expedited shipping tiers in Europe and LATAM.
+- Implement automated follow-ups for payment-pending orders to prevent fulfillment bottlenecks.
 
 
 Author
